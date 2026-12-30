@@ -24,6 +24,14 @@
     "status": "Active"
   },
   {
+    "name": "Ranjan Kumar",
+    "role": "Core Member",
+    "occupation": "Government Teacher",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
     "name": "Gulshan Kumar",
     "role": "Teacher",
     "occupation": "Teacher",
@@ -178,7 +186,7 @@
   {
     "name": "Keshab Jha",
     "role": "Core Member",
-    "occupation": "Student Leader (SFI)",
+    "occupation": "Student Leader",
     "since": "",
     "imageUrl": "",
     "status": "Active"
@@ -217,14 +225,6 @@
   },
   {
     "name": "Raja Ram Mahto",
-    "role": "Core Member",
-    "occupation": "Government Teacher",
-    "since": "",
-    "imageUrl": "",
-    "status": "Active"
-  },
-  {
-    "name": "Ranjan Kumar",
     "role": "Core Member",
     "occupation": "Government Teacher",
     "since": "",
