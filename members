@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Pandav Kumar Ray",
+    "role": "Founder",
+    "occupation": "Student",
+    "since": "2021",
+    "imageUrl": "https://scontent.fpat3-3.fna.fbcdn.net/v/t39.99422-6/929850036_1125165497213709_3656824984052649236_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=FBHpwt7h6XgQ7kNvwHdq4Np&_nc_oc=Adqvy8J4MzeFl_ddCgcf44Hjp_K2tRS9e7sb6STqBK9iaV7Bu2j150UiUK0gQ5eZfb4KjwID_a4VsSFQEhy_3xKO&_nc_zt=14&_nc_ht=scontent.fpat3-3.fna&_nc_gid=fm_tHFxMrFJYlEDdLWsTCw&_nc_ss=7b3a8&oh=00_AQZK53Y5LZL2MKfVduKcbs7C_ShG__xTXKnu_8_ibGjXdQ&oe=6B3B1B9E",
+    "status": "Active"
+  },
+  {
+    "name": "Rakesh Sahani",
+    "role": "Core Member",
+    "occupation": "Private Job",
+    "since": "2023",
+    "imageUrl": "https://scontent.fpat1-1.fna.fbcdn.net/v/t51.82787-15/763907267_18159381610472156_6948615825007500955_n.webp?stp=dst-jpg_tt6&cstp=mx1440x1920&ctp=s1440x1920&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1NSzwwNbu-AQ7kNvwGgrT2Q&_nc_oc=Adq_1LWYKKIfDqzf-m2qQ9G-euImwheNgdlcS2SUS8CLCAY4NMT0v6Ub4QzmPYGQxkqJs93zWzQXXwgyh7OsqHmj&_nc_zt=23&_nc_ht=scontent.fpat1-1.fna&_nc_gid=KVSKYad7srFhAEsk6tpQog&_nc_ss=7b3a8&oh=00_AQZXsJQeZnaTT6HdqXdUxU-p6C3cdjvPcNWn-2u-VgUGeg&oe=6B3AF018",
+    "status": "Active"
+  },
+  {
+    "name": "Vishal Sahani",
+    "role": "Core Member",
+    "occupation": "Self Employed",
+    "since": "2021",
+    "imageUrl": "https://scontent.fpat11-3.fna.fbcdn.net/v/t39.30808-6/907853013_2208153396481624_8047872429033370634_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1542x2048&ctp=s1542x2048&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Z-lSDWjgIToQ7kNvwE5-WqO&_nc_oc=AdqilfgQNFSxKP1wMwEODrEh9Ozgcg-Tq3lNr_c4i_0ITVaxMI9NEqkEOLCcbPtW0turFvGbWfXqFVuiuJURKlVO&_nc_zt=23&se=-1&_nc_ht=scontent.fpat11-3.fna&_nc_gid=U1LHsm7T6M9LpTuN3bffFQ&_nc_ss=7b3a8&oh=00_AQYTrkrAIQkQv7izMfE7HUwNzDkY7pu-payn-z2BxfgtYQ&oe=6B3B0F46",
+    "status": "Active"
+  },
+  {
+    "name": "Gulshan Kumar",
+    "role": "Teacher",
+    "occupation": "Teacher",
+    "since": "",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPJEH3KhYFw6xZ7-m8D6CP-Zd12gEoZdTM9XA05S0IARpC_8qfyqlWZCC0svRbv2polWMe3znbnKOD04W_H3REUbIh9LAymYbTmTUQlLKVK3ua3vqK0VZE9fQOBw5gyz6_4sBp_4hNdXmoTcm5RrF6tYZOF6X8Uze857ZKPcOyDOZ1SXc/s1600/gulshan%20sir.jpg",
+    "status": "Active"
+  },
+  {
+    "name": "Prateek Purve",
+    "role": "Businessman",
+    "occupation": "Businessman",
+    "since": "",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBZ70_7_DtSnUZwQAuLZpZ7Z6xxH72uJnjHLEz_qVLSWQVoSX_Mu-bD94nShXkahmQ1qgfs7nRoMPSa8vit5-ZsaGEPMgSO7U9jgxcaSPodUD8HjjyWZmIE6DFTf15rVjv20KIyS6gOdE7Kj__Kz6rlFG4-tLWcu_cvWfrjnC3KwHxAPs/s1600/prateek%20purve.jpg",
+    "status": "Active"
+  },
+  {
+    "name": "Bittu Singh",
+    "role": "Businessman",
+    "occupation": "Businessman",
+    "since": "",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcLz1E9imxd6rj1YQzpwgNsRLJb8b9fMu4LBuF0Jt4ph86cyWumsrDNJWe3nEoiPp7OP6TQkCKGvadWbAwE7SvAr2XgvczCri6x_-6JRHxe7y5qNHr_X_RUDYb3zZp4v3FujD74RBnHeZWkcuILY5__Pw4a7pqjZlHqracG5eVE1J6bfU/s1600/bittu%20singh.jpg",
+    "status": "Active"
+  },
+  {
+    "name": "Rajeev Kumar",
+    "role": "Core Member",
+    "occupation": "Private Employee (UAE)",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Nitish KR Chaurasiya",
+    "role": "Core Member",
+    "occupation": "Businessman",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Raju Singh",
+    "role": "Core Member",
+    "occupation": "Doctor",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Naveen Kumar",
+    "role": "Core Member",
+    "occupation": "Private Employee",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Puja Kumari",
+    "role": "Core Member",
+    "occupation": "Housewife",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Vivek Kumar",
+    "role": "Core Member",
+    "occupation": "Government Employee (SSB)",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Ganga Prasad Singhania",
+    "role": "Core Member",
+    "occupation": "Businessman",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Nitish Kumar",
+    "role": "Core Member",
+    "occupation": "Director of Shiksha Dham Narhan",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Raja Babu",
+    "role": "Core Member",
+    "occupation": "Private Employee",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Anand Kumar Ravi",
+    "role": "Core Member",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Rishikesh Kumar",
+    "role": "Core Member",
+    "occupation": "Government Employee",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Nitish Kumar",
+    "role": "Core Member",
+    "occupation": "Businessman",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Chandan Kumar",
+    "role": "Core Member",
+    "occupation": "Business Systems Analyst",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Mritunjay Kumar",
+    "role": "Core Member",
+    "occupation": "Corporate Employee",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Rajan Bhardwaj",
+    "role": "Core Member",
+    "occupation": "Private Employee",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Avinash Kumar",
+    "role": "Core Member",
+    "occupation": "Private Employee",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Keshab Jha",
+    "role": "Core Member",
+    "occupation": "Student Leader (SFI)",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Sonu Kumar",
+    "role": "Core Member",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Shivam Kumar",
+    "role": "Core Member",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Amit Kumar",
+    "role": "Core Member",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Rajan Singh",
+    "role": "Core Member",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Raja Ram Mahto",
+    "role": "Core Member",
+    "occupation": "Government Teacher",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  },
+  {
+    "name": "Ranjan Kumar",
+    "role": "Core Member",
+    "occupation": "Government Teacher",
+    "since": "",
+    "imageUrl": "",
+    "status": "Active"
+  }
+]
