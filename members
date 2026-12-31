@@ -255,5 +255,21 @@
     "since": "",
     "imageUrl": "",
     "status": "Active"
+  },
+  {
+    "name": "Vikky Kumar",
+    "role": "Core Member",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMV6WbnmqExy1wp6cVGWRIV6CBCMVq6DE1UmMYJV0RM5EcBpOjr4ww_YxxwMv0iEbkUWl_iyEzbfwWyBuvuNyrn3ko0bgOEWiAow5tnD2SjMojKe218WTBc8-3gxxNydZNkkyOjqHDvnlsYCBeDVvPBDmfsW9xDnb3mPodZa38d-5we7KbYH_A0EId8O4d/s1280/vikky.jfif",
+    "status": "Active"
+  },
+  {
+    "name": "Pintu Kumar",
+    "role": "Core Member",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvUqtI3eKHbT3rIMikE-NDm9gNb_cuaohiGIWcMV5zQ9AF2gEq3DpnLuVEG6xrhHxUC5FYIjIBaonESCgVEeEBGJPFLjEKfjmNGXi582dlGbm5Z_OgWeL-rgm9VaFJlcOjVhSoeNtox-eo1uQT0TkpTfDKKflwoA2tOfqc9kDjskU1ynD65IlcYf_prvjy/s320/pintu.jfif",
+    "status": "Active"
   }
 ]
