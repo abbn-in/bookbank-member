@@ -194,7 +194,7 @@
   },
   {
     "name": "Sonu Kumar",
-    "role": "Core Member",
+    "role": "Active Member",
     "occupation": "Student",
     "since": "",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnKrD5hgOlNRCc193vUbVEjA304AsKl9nJ7YQ-Xo9x6mFCP3st1B0gEL3hDtbjTE5EwGOPALerUArpQjPMazS57UXcmbAQnQBOfBRMAncJsHS8skq11Tr9L58qSYLlr3siPHkiEiu1_GJWPDAneOjFUMaXYkcyytQ3iWScAw3lFoxDgzY/s1600/sonu%20kumar.jpg",
@@ -202,7 +202,7 @@
   },
   {
     "name": "Shivam Kumar",
-    "role": "Core Member",
+    "role": "Active Member",
     "occupation": "Student",
     "since": "",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmM3PY9WN6hacVcOY_LwqVKah5Eb37-S95-stiEaaJjYi0mm9xv-FYtFVCIt27eA8n1ynxeYjHIiIR-S2NQ8iDrl7giSZLLW0EOE8jZN6n1xpTa4-iTxfwhfOSvTV8b6XfsRiOa48u5WJjL4dKleDmuiht09gvrDyN0flnTWCbBxfWzTc/s1600/shivam%20kumar.jpg",
@@ -210,7 +210,7 @@
   },
   {
     "name": "Ankit Kumar",
-    "role": "Core Member",
+    "role": "Active Member",
     "occupation": "Student",
     "since": "",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44hEUPHmM5DHEPg6mg6BUxm97iKUpddM6RaGlt_kpg2ZRSws334jkOtmGxBlxiV4IafLWuDGX4C_wwMttmIKM7b0_Creps0XUlQOmwjX411AwiLn38MWodMRaLnOmmFU10wX2PogndZJ5Yc9nkV6XTmwcTIbhJ_5Wrqx8PurpuxXJ0Lg/s1600/ankit%20kumar.jpg",
@@ -258,7 +258,7 @@
   },
   {
     "name": "Vikky Kumar",
-    "role": "Core Member",
+    "role": "Active Member",
     "occupation": "Student",
     "since": "",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMV6WbnmqExy1wp6cVGWRIV6CBCMVq6DE1UmMYJV0RM5EcBpOjr4ww_YxxwMv0iEbkUWl_iyEzbfwWyBuvuNyrn3ko0bgOEWiAow5tnD2SjMojKe218WTBc8-3gxxNydZNkkyOjqHDvnlsYCBeDVvPBDmfsW9xDnb3mPodZa38d-5we7KbYH_A0EId8O4d/s1280/vikky.jfif",
@@ -270,6 +270,14 @@
     "occupation": "Student",
     "since": "",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvUqtI3eKHbT3rIMikE-NDm9gNb_cuaohiGIWcMV5zQ9AF2gEq3DpnLuVEG6xrhHxUC5FYIjIBaonESCgVEeEBGJPFLjEKfjmNGXi582dlGbm5Z_OgWeL-rgm9VaFJlcOjVhSoeNtox-eo1uQT0TkpTfDKKflwoA2tOfqc9kDjskU1ynD65IlcYf_prvjy/s320/pintu.jfif",
+    "status": "Active"
+  },
+  {
+    "name": "Chandan Kumar Singh",
+    "role": "--unavailable--",
+    "occupation": "Student",
+    "since": "",
+    "imageUrl": "",
     "status": "Active"
   }
 ]
